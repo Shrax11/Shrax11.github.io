@@ -1028,3 +1028,430 @@ a, button { -webkit-tap-highlight-color: transparent; }
     scroll-behavior: auto !important;
   }
 }
+
+/* ============================================================
+   LAGOON MOTORS — FINAL PREMIUM REFINEMENT LAYER
+   Appended to the existing stylesheet to preserve its selectors.
+   Focus: polish, responsiveness, accessibility and smooth motion.
+   ============================================================ */
+
+/* 20. GLOBAL POLISH */
+:root {
+  --surface-soft: #f0f0f2;
+  --gold-line: linear-gradient(90deg, transparent, var(--gold-light), var(--gold), transparent);
+  --focus-ring: 0 0 0 4px rgba(201, 162, 39, .22);
+}
+
+html {
+  min-width: 320px;
+  scroll-padding-top: calc(var(--nav-height) + 1rem);
+  scrollbar-gutter: stable;
+}
+
+body {
+  min-width: 320px;
+  overflow-wrap: break-word;
+}
+
+main {
+  min-height: 55vh;
+}
+
+::selection {
+  color: #111216;
+  background: var(--gold-light);
+}
+
+:where(a, button, input, select, textarea, summary) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--gold-light);
+  outline-offset: 3px;
+  box-shadow: var(--focus-ring);
+}
+
+:where(button, input, select, textarea) {
+  accent-color: var(--gold-dark);
+}
+
+/* 21. REFINED NAVIGATION */
+.navbar {
+  isolation: isolate;
+}
+
+.nav-container {
+  min-width: 0;
+}
+
+.logo {
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+
+.nav-links a {
+  white-space: nowrap;
+}
+
+.hamburger {
+  position: relative;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.hamburger:focus-visible {
+  outline-color: var(--gold-light);
+  outline-offset: 5px;
+}
+
+.hamburger.active {
+  background: rgba(201, 162, 39, .08);
+}
+
+@media (min-width: 901px) {
+  .nav-links {
+    max-height: none;
+    overflow: visible;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 22. HERO AND IMAGE PRESENTATION */
+.hero {
+  min-height: clamp(430px, 56vw, 680px);
+  display: flex;
+  align-items: center;
+}
+
+.hero-grid {
+  width: 100%;
+}
+
+.hero img,
+.page-header,
+.car-img {
+  backface-visibility: hidden;
+}
+
+.hero img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.page-header {
+  background-color: #101116;
+  background-position: center;
+  background-size: cover;
+}
+
+.page-header .container {
+  position: relative;
+  z-index: 1;
+}
+
+.page-header h1,
+.hero h1 {
+  text-wrap: balance;
+}
+
+.hero p,
+.page-header p,
+.section-subtitle {
+  text-wrap: pretty;
+}
+
+/* 23. BUTTON STATES */
+.btn,
+.filter-btn,
+.faq-question {
+  touch-action: manipulation;
+}
+
+.btn:focus-visible {
+  color: var(--gold-light);
+  background: #101116;
+}
+
+.btn:disabled,
+button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+  transform: none;
+  box-shadow: none;
+}
+
+.filter-btn:focus-visible {
+  outline-color: var(--gold-dark);
+}
+
+/* 24. CARDS AND CONTENT */
+.cards-grid {
+  align-items: stretch;
+}
+
+.car-card {
+  height: 100%;
+}
+
+.car-img {
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+}
+
+.car-body > :last-child {
+  margin-bottom: 0;
+}
+
+.car-title,
+.section-title,
+.text-content h2 {
+  text-wrap: balance;
+}
+
+.car-specs {
+  line-height: 1.55;
+}
+
+/* 25. FORMS */
+.form-box form {
+  width: 100%;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #777982;
+  opacity: 1;
+}
+
+.form-group input:disabled,
+.form-group select:disabled,
+.form-group textarea:disabled {
+  cursor: not-allowed;
+  opacity: .65;
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group textarea {
+  line-height: 1.55;
+}
+
+.status-msg[aria-live],
+[role="status"],
+[role="alert"] {
+  overflow-wrap: anywhere;
+}
+
+/* 26. FAQ DETAIL */
+.faq-question {
+  cursor: pointer;
+}
+
+.faq-question:focus-visible {
+  position: relative;
+  z-index: 2;
+  outline-offset: -4px;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.faq-item.open .faq-question {
+  border-bottom: 1px solid rgba(201, 162, 39, .14);
+}
+
+/* 27. FOOTER */
+.footer a:focus-visible {
+  color: var(--gold-light);
+  outline-color: var(--gold-light);
+}
+
+.footer-grid > * {
+  min-width: 0;
+}
+
+.footer-bottom a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-decoration-color: rgba(247, 223, 145, .45);
+  text-underline-offset: 3px;
+}
+
+/* 28. OPTIONAL SCROLL REVEAL CLASS
+   Add .reveal to an element and .is-visible with JavaScript.
+   Elements remain visible if JavaScript is not running. */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-motion .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+}
+
+.js-motion .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 29. RESPONSIVE REFINEMENTS */
+@media (max-width: 1100px) {
+  .nav-links {
+    gap: .2rem;
+  }
+
+  .nav-links a {
+    padding-inline: .48rem;
+    font-size: .9rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero img {
+    width: 100%;
+    max-height: 460px;
+  }
+
+  .nav-links {
+    z-index: 1001;
+  }
+
+  .nav-links a {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(91%, var(--container-width));
+  }
+
+  .hero h1,
+  .page-header h1 {
+    max-width: 100%;
+    font-size: clamp(1.9rem, 9vw, 2.55rem);
+  }
+
+  .hero img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .car-card:hover {
+    transform: translateY(-3px);
+  }
+
+  .car-card:hover .car-img {
+    transform: scale(1.025);
+  }
+
+  .faq-question {
+    gap: .75rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .logo {
+    font-size: .98rem;
+  }
+
+  .hamburger {
+    width: 36px;
+  }
+
+  .filter-btn {
+    flex: 1 1 auto;
+  }
+}
+
+/* 30. HOVER ONLY WHERE A REAL HOVER DEVICE EXISTS */
+@media (hover: none) {
+  .car-card:hover,
+  .btn:hover,
+  .filter-btn:hover,
+  .nav-links a:hover {
+    transform: none;
+  }
+
+  .car-card:hover .car-img {
+    transform: none;
+    filter: none;
+  }
+
+  .btn:hover::before {
+    animation: none;
+  }
+}
+
+/* 31. ACCESSIBILITY AND MOTION PREFERENCES */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-delay: 0ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .js-motion .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 32. PRINT */
+@media print {
+  .navbar,
+  .hamburger,
+  .btn,
+  .filter-bar,
+  .footer {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+
+  .car-card,
+  .faq-item {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}

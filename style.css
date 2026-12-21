@@ -1,9 +1,11 @@
+
 /* =========================================================
-   LAGOON MOTORS — MAIN STYLESHEET
-   Replace the contents of your existing style.css with this.
+   LAGOON MOTORS — PREMIUM ANIMATED STYLESHEET
+   Theme: Black | Gold | White
    ========================================================= */
 
-/* 1. Theme and reset */
+/* 1. THEME AND RESET */
+
 :root {
   --bg-nav: #0b0b0d;
   --bg-hero: #1c1c1f;
@@ -18,7 +20,13 @@
   --muted: #555555;
   --container-width: 1200px;
   --nav-height: 75px;
+
   --shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  --gold-shadow: 0 8px 25px rgba(201, 162, 39, 0.25);
+
+  --transition-fast: 0.25s ease;
+  --transition-medium: 0.45s ease;
+  --transition-slow: 0.7s ease;
 }
 
 *,
@@ -32,35 +40,27 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-height) + 12px);
-  background-image: linear-gradient(#2c2c30, #f5f5f5, #2c2c30);
-  align-items: center;
-  justify-content: center;
+  background: var(--page-bg);
 }
 
 html.active {
-  scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-height) + 12px);
-  background-image: linear-gradient(#c9a227, #f5f5f5, #c9a227);
-  align-items: center;
-  justify-content: center;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-height) + 12px);
-  background: var(--page-bg);
-  align-items: center;
-  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #c9a227,
+    #f5f5f5,
+    #c9a227
+  );
 }
 
 body {
   min-height: 100vh;
-  width: 99vw;
+  width: 100%;
   color: var(--text-light-bg);
-  border: #333 solid 5px;
   background: var(--page-bg);
+  border: 5px solid #333;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 body,
@@ -103,7 +103,150 @@ button {
   margin-inline: auto;
 }
 
-/* 2. Small reusable effects */
+
+/* 2. GLOBAL ANIMATIONS */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-18px);
+  }
+  60% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(201, 162, 39, 0.35);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px 5px rgba(201, 162, 39, 0.12);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes goldLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes reveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    text-shadow: 0 0 5px rgba(201, 162, 39, 0.15);
+  }
+  50% {
+    text-shadow: 0 0 18px rgba(201, 162, 39, 0.7);
+  }
+}
+
 .offscreen {
   position: absolute;
   width: 1px;
@@ -120,18 +263,12 @@ button {
   animation: bounce 3s infinite;
 }
 
-@keyframes bounce {
-  0%, 20%, 50%, 80%, 100% { transform: translateY(0);}
-  40% { transform: translateY(-18px);}
-  60% { transform: translateY(-9px);}
-}
-
 .zoom {
-  transition: transform 0.35s ease;
+  transition: transform var(--transition-medium);
 }
 
 .zoom:hover {
-  transform: scale(1.04);
+  transform: scale(1.05);
 }
 
 .up {
@@ -150,7 +287,8 @@ button {
   line-height: 1.4;
   word-spacing: 4px;
   text-shadow: 2px 4px 2px #333;
-  transition: color 0.2s ease, text-shadow 0.25s ease;
+  transition: color var(--transition-medium),
+              text-shadow var(--transition-medium);
 }
 
 .up h1::after {
@@ -158,16 +296,21 @@ button {
   z-index: -1;
   bottom: -5px;
   left: 50%;
-  width: 100%;
+  width: 0;
   height: 3px;
   content: "";
-  background: transparent;
+  background: var(--btn-bg);
   transform: translateX(-50%);
-  transition: height 0.25s ease, width 0.25s ease;
+  transition: width var(--transition-medium);
 }
 
-.up h1::after.gold {
-  background-color: var(--btn-bg);
+.up h1:hover::after {
+  width: 100%;
+}
+
+.up .highlight {
+  transition: color var(--transition-medium),
+              text-shadow var(--transition-medium);
 }
 
 .up .highlight:hover {
@@ -175,21 +318,21 @@ button {
   text-shadow: 2px 5px 2px #000;
 }
 
-.up .highlight:hover::after {
-  width: 105%;
-  height: 105%;
-}
 
-/* 3. Navbar and hamburger menu */
+/* 3. NAVBAR AND HAMBURGER MENU */
+
 .navbar {
   position: sticky;
   top: 0;
   z-index: 1000;
   width: 100%;
   color: var(--text-dark-bg);
-  background: var(--bg-nav);
+  background: rgba(11, 11, 13, 0.96);
   border-bottom: 4px solid var(--border-dark);
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(12px);
+  animation: fadeDown 0.7s ease both;
 }
 
 .nav-container {
@@ -207,10 +350,18 @@ button {
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: 1px;
+  transition: transform var(--transition-medium),
+              color var(--transition-medium);
+}
+
+.logo:hover {
+  color: var(--btn-bg);
+  transform: scale(1.06);
 }
 
 .logo span {
   color: var(--btn-bg);
+  transition: color var(--transition-medium);
 }
 
 .nav-links {
@@ -220,19 +371,40 @@ button {
 }
 
 .nav-links a {
+  position: relative;
   display: inline-block;
   padding: 0.55rem 0.75rem;
   color: var(--text-muted-dark);
   border-radius: 8px;
   font-size: 0.95rem;
   font-weight: 500;
-  transition: color 0.2s ease, background-color 0.2s ease;
+  transition: color var(--transition-fast),
+              background var(--transition-fast),
+              transform var(--transition-fast);
+}
+
+.nav-links a::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  content: "";
+  background: var(--btn-bg);
+  transform: translateX(-50%);
+  transition: width var(--transition-medium);
 }
 
 .nav-links a:hover,
 .nav-links a:focus-visible {
   color: #fff;
   background: #333338;
+  transform: translateY(-3px);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 75%;
 }
 
 .nav-links a.active {
@@ -263,7 +435,13 @@ button {
   height: 3px;
   background: var(--text-dark-bg);
   border-radius: 3px;
-  transition: transform 0.25s ease, opacity 0.2s ease;
+  transition: transform var(--transition-medium),
+              opacity var(--transition-fast),
+              background var(--transition-fast);
+}
+
+.hamburger:hover span {
+  background: var(--btn-bg);
 }
 
 .hamburger.active span:nth-child(1) {
@@ -272,20 +450,43 @@ button {
 
 .hamburger.active span:nth-child(2) {
   opacity: 0;
+  transform: translateX(-15px);
 }
 
 .hamburger.active span:nth-child(3) {
   transform: translateY(-9px) rotate(-45deg);
 }
 
-/* 4. Hero and page headers */
+
+/* 4. HERO AND PAGE HEADERS */
+
 .hero {
+  position: relative;
+  overflow: hidden;
   padding: clamp(3.5rem, 7vw, 5rem) 0;
   color: var(--text-dark-bg);
   background: var(--bg-hero);
 }
 
+.hero::before {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 350px;
+  height: 350px;
+  content: "";
+  background: radial-gradient(
+    circle,
+    rgba(201, 162, 39, 0.16),
+    transparent 70%
+  );
+  border-radius: 50%;
+  animation: float 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
 .hero-grid {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
@@ -301,6 +502,14 @@ button {
   line-height: 1.2;
 }
 
+.hero h1 {
+  animation: fadeUp 0.9s ease both;
+}
+
+.hero p {
+  animation: fadeUp 1.1s ease both;
+}
+
 .hero p,
 .page-header p {
   margin-bottom: 2rem;
@@ -308,24 +517,49 @@ button {
   font-size: 1.1rem;
 }
 
+.hero img {
+  transition: transform 0.8s ease,
+              filter 0.8s ease;
+  animation: zoomIn 1.2s ease both;
+}
+
+.hero img:hover {
+  transform: scale(1.04);
+  filter: brightness(1.1);
+}
+
 .page-header {
+  position: relative;
+  overflow: hidden;
   padding: 4rem 1rem;
   text-align: center;
   color: #fff;
   background-color: var(--bg-hero);
-  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url("sports.jpg");
+  background-image:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("sports.jpg");
   background-position: center;
   background-size: cover;
+  animation: fadeIn 1s ease both;
+}
+
+.page-header h1 {
+  animation: fadeUp 0.8s ease both;
 }
 
 .page-header p {
   max-width: 650px;
   margin: 0 auto;
+  animation: fadeUp 1s ease both;
 }
 
-/* 5. Buttons */
+
+/* 5. BUTTONS */
+
 .btn {
+  position: relative;
   display: inline-block;
+  overflow: hidden;
   padding: 0.85rem 1.75rem;
   color: var(--btn-text);
   background: var(--btn-bg);
@@ -335,14 +569,42 @@ button {
   font-weight: 700;
   text-align: center;
   cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition: color var(--transition-medium),
+              background var(--transition-medium),
+              transform var(--transition-medium),
+              box-shadow var(--transition-medium);
+}
+
+.btn::before {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255,255,255,.35),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.btn:hover::before {
+  left: 100%;
 }
 
 .btn:hover,
 .btn:focus-visible {
   color: var(--btn-bg);
   background: var(--bg-nav);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
+  box-shadow: var(--gold-shadow);
+}
+
+.btn:active {
+  transform: translateY(-1px) scale(0.97);
 }
 
 .btn-block {
@@ -350,15 +612,33 @@ button {
   width: 100%;
 }
 
-/* 6. General sections and car cards */
+
+/* 6. GENERAL SECTIONS AND CAR CARDS */
+
 .section {
   padding: 4.5rem 0;
 }
 
 .section-title {
+  position: relative;
+  display: inline-block;
   margin-bottom: 0.5rem;
   color: var(--bg-nav);
   font-size: 2rem;
+}
+
+.section-title::after {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin-top: 8px;
+  content: "";
+  background: var(--btn-bg);
+  transition: width var(--transition-medium);
+}
+
+.section-title:hover::after {
+  width: 100%;
 }
 
 .section-subtitle {
@@ -374,11 +654,15 @@ button {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 280px), 1fr)
+  );
   gap: 2rem;
 }
 
 .car-card {
+  position: relative;
   display: flex;
   overflow: hidden;
   flex-direction: column;
@@ -387,12 +671,16 @@ button {
   border: 1px solid #e5e5e5;
   border-radius: 8px;
   box-shadow: 0 4px 16px rgba(0,0,0,.06);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform var(--transition-medium),
+              box-shadow var(--transition-medium),
+              border-color var(--transition-medium);
+  animation: fadeUp 0.8s ease both;
 }
 
 .car-card:hover {
-  transform: translateY(-7px);
-  box-shadow: var(--shadow);
+  transform: translateY(-10px);
+  border-color: var(--btn-bg);
+  box-shadow: 0 18px 40px rgba(0,0,0,.16);
 }
 
 .car-img {
@@ -400,10 +688,20 @@ button {
   height: 210px;
   object-fit: cover;
   background: #dcdcdc;
+  transition: transform 0.8s ease,
+              filter 0.6s ease;
+}
+
+.car-card:hover .car-img {
+  transform: scale(1.09);
+  filter: brightness(1.08);
 }
 
 .car-body {
+  position: relative;
+  z-index: 1;
   padding: 1.5rem;
+  background: var(--card-bg);
 }
 
 .car-tag {
@@ -416,12 +714,24 @@ button {
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
+  transition: background var(--transition-fast),
+              color var(--transition-fast);
+}
+
+.car-card:hover .car-tag {
+  color: var(--btn-text);
+  background: var(--btn-bg);
 }
 
 .car-title {
   margin-bottom: 0.4rem;
   color: var(--bg-nav);
   font-size: clamp(1.35rem, 2vw, 2rem);
+  transition: color var(--transition-fast);
+}
+
+.car-card:hover .car-title {
+  color: #a17c0b;
 }
 
 .car-specs {
@@ -435,6 +745,11 @@ button {
   color: var(--btn-bg);
   font-size: 1.15rem;
   font-weight: 700;
+  transition: transform var(--transition-fast);
+}
+
+.car-card:hover .service-price {
+  transform: translateX(4px);
 }
 
 .car-price {
@@ -444,7 +759,9 @@ button {
   font-weight: 800;
 }
 
-/* 7. Cars page filter */
+
+/* 7. CARS PAGE FILTER */
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -460,7 +777,11 @@ button {
   border-radius: 4px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: color var(--transition-fast),
+              background var(--transition-fast),
+              border-color var(--transition-fast),
+              transform var(--transition-fast),
+              box-shadow var(--transition-fast);
 }
 
 .filter-btn:hover,
@@ -468,9 +789,17 @@ button {
   color: var(--btn-text);
   background: var(--btn-bg);
   border-color: var(--btn-bg);
+  transform: translateY(-3px);
+  box-shadow: var(--gold-shadow);
 }
 
-/* 8. Service form */
+.filter-btn:active {
+  transform: scale(0.96);
+}
+
+
+/* 8. SERVICE FORM */
+
 #service-form {
   width: 100%;
   text-align: center;
@@ -484,6 +813,13 @@ button {
   background: var(--border-dark);
   border-radius: 8px;
   text-align: center;
+  box-shadow: var(--shadow);
+  transition: box-shadow var(--transition-medium),
+              transform var(--transition-medium);
+}
+
+.form-box:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,.2);
 }
 
 .form-group {
@@ -496,6 +832,7 @@ button {
   margin-bottom: 0.6rem;
   color: #fff;
   font-weight: 600;
+  transition: color var(--transition-fast);
 }
 
 input,
@@ -514,18 +851,25 @@ textarea {
   border: 1px solid #ccc;
   border-radius: 4px;
   font-size: 1rem;
-}
-
-.form-group textarea {
-  min-height: 130px;
-  resize: vertical;
+  transition: border-color var(--transition-fast),
+              box-shadow var(--transition-fast),
+              background var(--transition-fast),
+              transform var(--transition-fast);
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-  outline: 2px solid var(--btn-bg);
-  outline-offset: 2px;
+  outline: none;
+  border-color: var(--btn-bg);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(201,162,39,.18);
+  transform: translateY(-2px);
+}
+
+.form-group textarea {
+  min-height: 130px;
+  resize: vertical;
 }
 
 option {
@@ -537,85 +881,577 @@ option {
   margin-top: 1rem;
   color: #8fe0a1;
   font-weight: 600;
+  animation: fadeUp 0.4s ease both;
 }
 
-/* 9. FAQ accordion */
+
+/* 9. FAQ ACCORDION */
+/* =========================================================
+   LAGOON MOTORS
+   ULTRA PREMIUM ANIMATED FAQ ACCORDION
+   BLACK • GOLD • WHITE
+   ========================================================= */
+
+/* FAQ CONTAINER */
+
 .faq-container {
-  max-width: 800px;
-  margin: 0 auto;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    perspective: 1200px;
 }
+
+
+/* ANIMATIONS */
+
+@keyframes faqFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes faqSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes faqGlow {
+    0%, 100% {
+        box-shadow: 0 5px 20px rgba(201,162,39,.12);
+    }
+
+    50% {
+        box-shadow: 0 10px 35px rgba(201,162,39,.3);
+    }
+}
+
+@keyframes faqShine {
+    0% {
+        left: -150%;
+    }
+
+    100% {
+        left: 150%;
+    }
+}
+
+@keyframes faqRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(180deg);
+    }
+}
+
+@keyframes faqTextReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes faqGoldPulse {
+    0%, 100% {
+        border-color: #c9a227;
+    }
+
+    50% {
+        border-color: #f5d76e;
+    }
+}
+
+@keyframes faqIconBounce {
+    0%, 100% {
+        transform: rotate(180deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.15);
+    }
+}
+
+
+/* FAQ ITEM */
 
 .faq-item {
-  overflow: hidden;
-  margin-bottom: 1rem;
-  background: var(--card-bg);
-  border: 1px solid #e0e0e0;
-  border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 22px;
+
+    background: #f5f5f5;
+
+    border: 1px solid #dedede;
+    border-left: 4px solid transparent;
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.06);
+
+    transform-style: preserve-3d;
+
+    transition:
+        transform .5s cubic-bezier(.2,.8,.2,1),
+        box-shadow .5s ease,
+        border-color .4s ease,
+        background .4s ease;
 }
+
+/* HOVER EFFECT */
+
+.faq-item:hover {
+    transform: translateY(-7px) scale(1.01);
+
+    border-left-color: #c9a227;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.12),
+        0 5px 20px rgba(201,162,39,.12);
+}
+
+/* ACTIVE ITEM */
+
+.faq-item.open {
+    background: #fff;
+
+    border: 1px solid #c9a227;
+    border-left: 5px solid #c9a227;
+
+    box-shadow:
+        0 12px 35px rgba(201,162,39,.18),
+        0 5px 15px rgba(0,0,0,.06);
+
+    animation: faqGlow 3s ease-in-out infinite;
+}
+
+
+/* QUESTION BUTTON */
 
 .faq-question {
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1.25rem 1.5rem;
-  color: var(--bg-nav);
-  background: transparent;
-  border: 0;
-  font-size: 1.1rem;
-  font-weight: 700;
-  text-align: left;
-  cursor: pointer;
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    width: 100%;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 23px 25px;
+
+    color: #111;
+    background: transparent;
+
+    border: none;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        color .4s ease,
+        background .4s ease,
+        padding .4s ease,
+        letter-spacing .4s ease;
 }
+
+/* QUESTION LIGHT SWEEP */
+
+.faq-question::before {
+    position: absolute;
+    top: 0;
+    left: -150%;
+
+    width: 70%;
+    height: 100%;
+
+    content: "";
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(201,162,39,.15),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+.faq-question:hover::before {
+    animation: faqShine .8s ease;
+}
+
+/* QUESTION HOVER */
+
+.faq-question:hover {
+    color: #a17c0b;
+    letter-spacing: .4px;
+    padding-left: 32px;
+}
+
+/* ACTIVE QUESTION */
+
+.faq-item.open .faq-question {
+    color: #a17c0b;
+    background: linear-gradient(
+        90deg,
+        rgba(201,162,39,.12),
+        transparent
+    );
+}
+
+
+/* QUESTION TEXT */
+
+.faq-question span:first-child {
+    position: relative;
+    transition:
+        transform .45s ease,
+        color .4s ease;
+}
+
+.faq-item.open .faq-question span:first-child {
+    transform: translateX(5px);
+}
+
+
+/* ICON */
 
 .faq-icon {
-  flex: 0 0 auto;
-  font-size: 1.4rem;
-  transition: transform 0.3s ease;
+    position: relative;
+
+    display: flex;
+
+    width: 38px;
+    height: 38px;
+
+    flex: 0 0 38px;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #111;
+
+    background: #e6e6e6;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    transition:
+        transform .6s cubic-bezier(.68,-.55,.27,1.55),
+        color .4s ease,
+        background .4s ease,
+        box-shadow .4s ease;
 }
+
+/* ICON HOVER */
+
+.faq-question:hover .faq-icon {
+    color: white;
+    background: #c9a227;
+    transform: rotate(90deg);
+}
+
+/* ICON ACTIVE */
 
 .faq-item.open .faq-icon {
-  transform: rotate(180deg);
+    color: #111;
+    background: #c9a227;
+
+    transform: rotate(180deg);
+
+    box-shadow: 0 0 20px rgba(201,162,39,.4);
 }
+
+.faq-item.open:hover .faq-icon {
+    animation: faqIconBounce 1.2s ease-in-out infinite;
+}
+
+
+/* ANSWER WRAPPER */
 
 .faq-answer {
-  max-height: 0;
-  overflow: hidden;
-  padding: 0 1.5rem;
-  transition: max-height 0.35s ease;
+    display: grid;
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+
+    padding: 0 25px;
+
+    transition:
+        grid-template-rows .65s cubic-bezier(.2,.8,.2,1),
+        opacity .5s ease,
+        padding .5s ease;
 }
+
+.faq-answer > div {
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ANSWER OPEN */
+
+.faq-item.open .faq-answer {
+    grid-template-rows: 1fr;
+
+    opacity: 1;
+
+    padding: 5px 25px 25px;
+}
+
+
+/* ANSWER TEXT */
 
 .faq-answer p {
-  padding-bottom: 1.25rem;
-  color: #333;
+    position: relative;
+
+    color: #444;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    opacity: 0;
+
+    transform: translateY(20px);
+
+    filter: blur(5px);
+
+    transition:
+        opacity .6s ease .15s,
+        transform .6s ease .15s,
+        filter .6s ease .15s;
 }
 
-/* 10. About and legal content */
-.text-content {
-  max-width: 800px;
-  margin: 0 auto;
+/* REVEAL TEXT */
+
+.faq-item.open .faq-answer p {
+    opacity: 1;
+
+    transform: translateY(0);
+
+    filter: blur(0);
+
+    animation: faqTextReveal .7s ease both;
 }
 
-.text-content h2 {
-  margin: 2rem 0 0.75rem;
-  color: var(--bg-nav);
+
+/* ANSWER LISTS */
+
+.faq-answer ul {
+    margin: 15px 0;
+    padding-left: 20px;
 }
 
-.text-content p {
-  margin-bottom: 1rem;
-  color: #333;
+.faq-answer li {
+    margin-bottom: 10px;
+
+    opacity: 0;
+
+    transform: translateX(-15px);
+
+    transition:
+        opacity .45s ease,
+        transform .45s ease;
 }
 
-/* 11. Footer */
+.faq-item.open .faq-answer li {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.faq-item.open .faq-answer li:nth-child(1) {
+    transition-delay: .1s;
+}
+
+.faq-item.open .faq-answer li:nth-child(2) {
+    transition-delay: .2s;
+}
+
+.faq-item.open .faq-answer li:nth-child(3) {
+    transition-delay: .3s;
+}
+
+.faq-item.open .faq-answer li:nth-child(4) {
+    transition-delay: .4s;
+}
+
+
+/* ANSWER LINKS */
+
+.faq-answer a {
+    position: relative;
+
+    color: #a17c0b;
+
+    text-decoration: none;
+
+    transition:
+        color .3s ease,
+        letter-spacing .3s ease;
+}
+
+.faq-answer a::after {
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    content: "";
+
+    background: #c9a227;
+
+    transition: width .4s ease;
+}
+
+.faq-answer a:hover::after {
+    width: 100%;
+}
+
+.faq-answer a:hover {
+    color: #111;
+    letter-spacing: .5px;
+}
+
+
+/* GOLD BOTTOM LINE */
+
+.faq-item::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #c9a227,
+        #f5d76e,
+        #c9a227
+    );
+
+    transition: width .6s ease;
+}
+
+.faq-item:hover::after,
+.faq-item.open::after {
+    width: 100%;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.faq-question:focus-visible {
+    outline: 3px solid #c9a227;
+    outline-offset: -4px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .faq-container {
+        width: 94%;
+    }
+
+    .faq-item {
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    .faq-question {
+        padding: 17px;
+        font-size: 15px;
+        gap: 12px;
+    }
+
+    .faq-question:hover {
+        padding-left: 20px;
+    }
+
+    .faq-icon {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+        font-size: 19px;
+    }
+
+    .faq-answer {
+        padding: 0 17px;
+    }
+
+    .faq-item.open .faq-answer {
+        padding: 5px 17px 20px;
+    }
+
+    .faq-answer p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .faq-item,
+    .faq-question,
+    .faq-icon,
+    .faq-answer,
+    .faq-answer p,
+    .faq-answer li {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* 11. FOOTER */
+
 .footer {
   margin-top: auto;
   padding: 3.5rem 0 2rem;
   color: var(--text-muted-dark);
   background-color: var(--bg-nav);
-  background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.82)), url("footer.jpg");
+  background-image:
+    linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.82)),
+    url("footer.jpg");
   background-position: center;
   background-size: cover;
+  background-attachment: fixed;
 }
 
 .footer-grid {
@@ -629,6 +1465,12 @@ option {
 .footer h4 {
   margin-bottom: 1rem;
   color: var(--text-dark-bg);
+  transition: color var(--transition-fast);
+}
+
+.footer h3:hover,
+.footer h4:hover {
+  color: var(--btn-bg);
 }
 
 .footer ul li {
@@ -636,12 +1478,15 @@ option {
 }
 
 .footer ul a {
-  transition: color 0.2s ease;
+  display: inline-block;
+  transition: color var(--transition-fast),
+              transform var(--transition-fast);
 }
 
 .footer ul a:hover,
 .footer ul a:focus-visible {
   color: var(--btn-bg);
+  transform: translateX(6px);
 }
 
 .footer-bottom {
@@ -651,8 +1496,34 @@ option {
   text-align: center;
 }
 
-/* 12. Responsive layout and working mobile navigation */
+
+/* 12. GENERAL LINK AND IMAGE EFFECTS */
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--btn-bg);
+  outline-offset: 4px;
+}
+
+img {
+  transition: filter var(--transition-medium);
+}
+
+::selection {
+  color: #0b0b0d;
+  background: var(--btn-bg);
+}
+
+
+/* 13. RESPONSIVE TABLET NAVIGATION */
+
 @media (max-width: 900px) {
+
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -671,30 +1542,79 @@ option {
     top: 100%;
     right: 0;
     left: 0;
-    display: none;
+    display: flex;
     align-items: stretch;
     flex-direction: column;
     gap: 0;
-    padding: 0.5rem 5% 1rem;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 5%;
+    visibility: hidden;
+    opacity: 0;
     background: var(--bg-nav);
-    border-top: 1px solid var(--border-dark);
+    border-top: 1px solid transparent;
     box-shadow: 0 12px 18px rgba(0,0,0,.2);
+    transition: max-height 0.5s ease,
+                opacity 0.35s ease,
+                padding 0.35s ease,
+                visibility 0.35s ease;
   }
 
-  /* Your JavaScript should add/remove "active" on .nav-links. */
+  /* JavaScript adds/removes active on .nav-links */
+
   .nav-links.active {
-    display: flex;
+    max-height: 450px;
+    padding: 0.5rem 5% 1rem;
+    visibility: visible;
+    opacity: 1;
+    border-top-color: var(--border-dark);
   }
 
   .nav-links a {
     display: block;
     padding: 0.9rem 0.75rem;
+    transform: translateX(-15px);
+    transition: transform 0.35s ease,
+                color var(--transition-fast),
+                background var(--transition-fast);
+  }
+
+  .nav-links.active a {
+    transform: translateX(0);
+  }
+
+  .nav-links a:nth-child(1) {
+    transition-delay: 0.05s;
+  }
+
+  .nav-links a:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+
+  .nav-links a:nth-child(3) {
+    transition-delay: 0.15s;
+  }
+
+  .nav-links a:nth-child(4) {
+    transition-delay: 0.2s;
+  }
+
+  .nav-links a:nth-child(5) {
+    transition-delay: 0.25s;
   }
 }
 
+
+/* 14. RESPONSIVE MOBILE LAYOUT */
+
 @media (max-width: 600px) {
+
   :root {
     --nav-height: 66px;
+  }
+
+  body {
+    border-width: 2px;
   }
 
   .container {
@@ -749,10 +1669,66 @@ option {
 
   .footer {
     padding-top: 2.5rem;
+    background-attachment: scroll;
+  }
+
+  .page-header {
+    padding: 3rem 1rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.3rem;
   }
 }
 
+
+/* 15. SMALL SCREEN OPTIMIZATION */
+
+@media (max-width: 380px) {
+
+  .logo {
+    font-size: 1rem;
+  }
+
+  .hero h1,
+  .page-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .section-title {
+    font-size: 1.45rem;
+  }
+
+  .car-body {
+    padding: 1rem;
+  }
+
+  .nav-container {
+    gap: 0.5rem;
+  }
+}
+
+
+/* 16. SCROLL-TRIGGERED REVEAL
+   Supported browsers only.
+   Elements remain visible in unsupported browsers.
+*/
+
+@supports (animation-timeline: view()) {
+
+  .car-card {
+    animation: fadeUp linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+
+}
+
+
+/* 17. ACCESSIBILITY: REDUCED MOTION */
+
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -761,4 +1737,5 @@ option {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+
 }

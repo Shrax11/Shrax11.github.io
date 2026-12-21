@@ -1,3 +1,4 @@
+
 * {
             margin: 0;
             padding: 0;
@@ -164,4 +165,171 @@
             #menu:checked ~ .items {
                 max-height: 500px;
             }
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background: rgb(235, 236, 242);
+        }
+
+        header {
+            width: 100%;
+            background: #1c1c1f;
+        }
+
+        #main {
+            background: #0b1d2a;
+            height: 100vh;
+        }
+        
+        .center {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+        }
+
+        .menu {
+            width: 100%;
+            min-height: 75px;
+            padding: 15px 5%;
+            position: relative;
+            box-sizing: border-box;
+            background: #1c1c1f;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            white-space: nowrap;
+            font-size: 32px;
+            color: #C9A227;
+            font-weight: 600;
+        }
+
+        #menu {
+            display: none;
+        }
+
+        .logo label {
+            display: none;
+        }
+
+        .items {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .item {
+            transition: 0.3s;
+            border-radius: 5px;
+            font-size: 15px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .item:hover {
+            background: rgba(100, 100, 100, 0.5);
+            color: #C9A227;
+            border-radius: 20px;
+            padding: 15px;
+        }
+
+        .Icons {
+            display: none;
+            width: 35px;
+            height: 30px;
+            cursor: pointer;
+            flex-direction: column;
+            justify-content: space-between;
+            z-index: 100;
+        }
+
+        .Icons span {
+          display: block;
+          width: 35px;
+          height: 4px;
+          background: white;
+          border-radius: 5px;
+          transition: 0.3s;
+        }
+
+        .hero {
+            height: 40vh;
+            background-image: url('employee.jpg');
+        }
+        }
+
+        @media screen and (max-width: 800px) {
+            .menu {
+                flex-wrap: wrap;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            .Icons {
+                display: flex;            
+            }
+
+            .Icons span {
+                display: block;
+                width: 35px;
+                height: 5px;
+                background-color: white;
+                border-radius: 25px;
+                position: absolute;
+                right: 5vw;
+            }
+
+            .Icons span:nth-child(1) {
+                top: 24px;
+            }
+
+            .Icons span:nth-child(2) {
+                top: 36px;
+            }
+            .Icons span:nth-child(3) {
+                top: 48px;
+            }
+
+            .items {
+                top: 100%;
+                left: 0;
+                background: #1c1c1f;
+                display: flex;
+                position: absolute;
+                flex-direction: column;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.4 ease;
+            }
+
+            .menu .item:hover {
+                padding: 15px;
+                border-radius: 0;
+                border-top: 0.5mm solid rgb(52, 53, 72);
+            }
+
+            .menu .item {
+                width: 100%;
+                border-radius: 0;
+                padding: 15px;
+            }
+
+            #menu:checked ~ .items {
+                max-height: 500px;
+            }
+        }
+    

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -181,3 +182,188 @@
   <script src="cars.js"></script>
 </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cars For Sale | Lagoon Motors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo bounce">LAGOON <span>MOTORS</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html" class="active">Cars For Sale</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="t&c.html">Terms and Conditions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Cars For Sale</h1>
+      <p>Every vehicle undergoes a 150-point mechanical and cosmetic inspection before hitting our showroom floor.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards-grid" id="cars-grid">
+        <article class="car-card" data-category="sedan">
+          <img src="apex.jpg" alt="2025 Lagoon Apex GT" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">Sedan</span>
+            <h3 class="car-title">2025 Lagoon Apex GT</h3>
+            <p class="car-specs">Automatic • 4,200 km • Twin-Turbo V6</p>
+            <p class="car-price">$58,900</p>
+            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2025 Lagoon Apex GT">Inquire Now</button></a>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="suv">
+          <img src="dune.jpg" alt="2024 Lagoon Dune X7" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">SUV</span>
+            <h3 class="car-title">2024 Lagoon Dune X7</h3>
+            <p class="car-specs">AWD • 11,500 km • Hybrid V8</p>
+            <p class="car-price">$72,400</p>
+            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2024 Lagoon Dune X7">Inquire Now</button></a>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="electric">
+          <img src="volt.jpg" alt="2025 Lagoon Volt S" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">Electric</span>
+            <h3 class="car-title">2025 Lagoon Volt S</h3>
+            <p class="car-specs">Dual Motor • 1,100 km • 520 km Range</p>
+            <p class="car-price">$64,000</p>
+           <a href="#service-form"> <button class="btn btn-block inquire-btn" data-car="2025 Lagoon Volt S">Inquire Now</button></a>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="suv">
+          <img src="trailmaster.jpg" alt="2023 Lagoon Trailmaster" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">SUV</span>
+            <h3 class="car-title">2023 Lagoon Trailmaster</h3>
+            <p class="car-specs">4x4 • 24,000 km • 3.5L V6</p>
+            <p class="car-price">$46,500</p>
+            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2023 Lagoon Trailmaster">Inquire Now</button></a>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="sedan">
+          <img src="speed-8.jpg" alt="2024 Lagoon Speed-8" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">Sedan</span>
+            <h3 class="car-title">2024 Lagoon Speed-8</h3>
+            <p class="car-specs">4x4 • 37,000 km • 5.0L V6</p>
+            <p class="car-price">$52,500</p>
+            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2024 Lagoon Speed-8">Inquire Now</button></a>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="electric">
+          <img src="speed-10.jpg" alt="2025 Lagoon Speed-10" class="car-img" />
+          <div class="car-body">
+            <span class="car-tag">Electric</span>
+            <h3 class="car-title">2025 Lagoon Speed-10</h3>
+            <p class="car-specs">4x6 • 45,000 km • 4.5L V6</p>
+            <p class="car-price">$72,500</p>
+            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2025 Lagoon Speed-10">Inquire Now</button></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="form-box">
+        <h2 class="section-title" style="margin-bottom: 1.5rem;">Buy A Car</h2>
+        <form id="service-form">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" required placeholder="Alex Morgan" style="justify-content: center;text-align: center;align-items: center;"/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required placeholder="alex@example.com" style="justify-content: center;text-align: center;align-items: center;"/>
+          </div>
+          <div class="form-group" >
+            <label for="serviceType">Preferred Car To Be Bought</label>
+            <select id="serviceType" required style="justify-content: center;text-align: center;align-items: center;">
+              <option value="2025 Lagoon Apex GT">2025 Lagoon Apex GT</option>
+              <option value="2024 Lagoon Dune X7">2024 Lagoon Dune X7</option>
+              <option value="2025 Lagoon Volt S">2025 Lagoon Volt S</option>
+              <option value="2023 Lagoon Trailmaster">2023 Lagoon Trailmaster</option>
+              <option value="2024 Lagoon Speed-8">2024 Lagoon Speed-8</option>
+              <option value="2025 Lagoon Speed-10">2025 Lagoon Speed-10</option>
+            </select>
+          </div>
+          <div class="form-group" >
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" required style="justify-content: center;text-align: center;align-items: center;"/>
+          </div>
+          <button type="submit" class="btn btn-block">Confirm Booking</button>
+          <p class="status-msg" id="service-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>LAGOON MOTORS</h3>
+          <p>Delivering vetted performance automobiles and transparent ownership experiences.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cars.html">Cars For Sale</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Other Automobile Websites</h4>
+          <ul>
+            <li><a href="https://nordmotion.com">Nord Automobiles</a></li>
+            <li><a href="https://gacmotor.com.ng">GAC Motors</a></li>
+            <li><a href="https://jacnigeria.com">JAC Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Lagoon Motors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cars.js"></script>
+</body>
+</html>
+>>>>>>> f04695a69f6cc788655b6429aff0cc18a996d5eb

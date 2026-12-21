@@ -2,20 +2,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore premium luxury, performance, SUV and electric vehicles at Lagoon Motors.">
   <title>Cars For Sale | Lagoon Motors</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cars.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
+  <!-- NAVIGATION -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo bounce">LAGOON <span>MOTORS</span></a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+
+      <a href="index.html" class="logo bounce">
+        LAGOON <span>MOTORS</span>
+      </a>
+
+      <button class="hamburger" id="hamburger"
+        aria-label="Toggle Menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
         <span></span>
         <span></span>
         <span></span>
       </button>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="cars.html" class="active">Cars For Sale</a></li>
@@ -25,102 +44,552 @@
         <li><a href="privacy.html">Privacy Policy</a></li>
         <li><a href="t&c.html">Terms and Conditions</a></li>
       </ul>
+
     </div>
   </nav>
 
-  <header class="page-header">
-    <div class="container">
-      <h1>Cars For Sale</h1>
-      <p>Every vehicle undergoes a 150-point mechanical and cosmetic inspection before hitting our showroom floor.</p>
+
+  <!-- HERO SECTION -->
+  <header class="cars-hero">
+
+    <div class="cars-hero-overlay"></div>
+
+    <div class="container cars-hero-content">
+
+      <span class="cars-eyebrow">THE LAGOON COLLECTION</span>
+
+      <h1>
+        FIND YOUR
+        <span>PERFECT DRIVE.</span>
+      </h1>
+
+      <p>
+        Discover exceptional engineering, timeless luxury
+        and exhilarating performance. Your next driving
+        experience begins here.
+      </p>
+
+      <a href="#inventory" class="btn cars-hero-btn">
+        EXPLORE INVENTORY
+      </a>
+
+      <div class="hero-stats">
+        <div>
+          <strong>06</strong>
+          <span>FEATURED VEHICLES</span>
+        </div>
+
+        <div>
+          <strong>150+</strong>
+          <span>INSPECTION POINTS</span>
+        </div>
+
+        <div>
+          <strong>100%</strong>
+          <span>DRIVING AMBITION</span>
+        </div>
+      </div>
+
     </div>
   </header>
 
-  <section class="section">
+
+  <!-- INVENTORY -->
+  <section class="section inventory-section" id="inventory">
+
     <div class="container">
-      <div class="cards-grid" id="cars-grid">
-        <article class="car-card" data-category="sedan">
-          <img src="apex.jpg" alt="2025 Lagoon Apex GT" class="car-img" />
+
+      <div class="inventory-heading">
+        <div>
+          <span class="cars-eyebrow">EXPLORE OUR SHOWROOM</span>
+          <h2 class="section-title">THE VEHICLE COLLECTION</h2>
+          <p>Performance meets sophistication. Find the car that moves you.</p>
+        </div>
+
+        <div class="inventory-count">
+          <span id="car-count">06</span>
+          <small>VEHICLES AVAILABLE</small>
+        </div>
+      </div>
+
+
+      <!-- SEARCH AND FILTER -->
+      <div class="inventory-controls">
+
+        <div class="car-search">
+          <span aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="car-search"
+            placeholder="Search by vehicle name..."
+            aria-label="Search vehicles">
+        </div>
+
+        <div class="filter-buttons" aria-label="Filter vehicles">
+
+          <button class="filter-btn active" data-filter="all">
+            All Cars
+          </button>
+
+          <button class="filter-btn" data-filter="sedan">
+            Sedans
+          </button>
+
+          <button class="filter-btn" data-filter="suv">
+            SUVs
+          </button>
+
+          <button class="filter-btn" data-filter="electric">
+            Electric
+          </button>
+
+        </div>
+
+        <div class="sort-control">
+          <label for="sort-cars">Sort by:</label>
+
+          <select id="sort-cars">
+            <option value="default">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+      </div>
+
+
+      <!-- CAR GRID -->
+      <div class="cards-grid luxury-car-grid" id="cars-grid">
+
+
+        <!-- CAR 1 -->
+        <article class="car-card luxury-card" data-category="sedan"
+          data-price="58900" data-name="2025 Lagoon Apex GT">
+
+          <div class="car-image-wrap">
+
+            <span class="car-tag">SEDAN</span>
+
+            <img src="apex.jpg"
+              alt="2025 Lagoon Apex GT"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
           <div class="car-body">
-            <span class="car-tag">Sedan</span>
-            <h3 class="car-title">2025 Lagoon Apex GT</h3>
-            <p class="car-specs">Automatic • 4,200 km • Twin-Turbo V6</p>
-            <p class="car-price">$58,900</p>
-            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2025 Lagoon Apex GT">Inquire Now</button></a>
+
+            <span class="car-year">2025 MODEL</span>
+
+            <h3 class="car-title">Lagoon Apex GT</h3>
+
+            <p class="car-specs">
+              Automatic <span>•</span> 4,200 km <span>•</span> Twin-Turbo V6
+            </p>
+
+            <div class="car-details">
+              <span>Transmission</span>
+              <strong>Automatic</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Mileage</span>
+              <strong>4,200 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$58,900</p>
+              </div>
+
+              <span class="price-label">PREMIUM</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2025 Lagoon Apex GT">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
 
-        <article class="car-card" data-category="suv">
-          <img src="dune.jpg" alt="2024 Lagoon Dune X7" class="car-img" />
-          <div class="car-body">
+
+        <!-- CAR 2 -->
+        <article class="car-card luxury-card" data-category="suv"
+          data-price="72400" data-name="2024 Lagoon Dune X7">
+
+          <div class="car-image-wrap">
+
             <span class="car-tag">SUV</span>
-            <h3 class="car-title">2024 Lagoon Dune X7</h3>
-            <p class="car-specs">AWD • 11,500 km • Hybrid V8</p>
-            <p class="car-price">$72,400</p>
-            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2024 Lagoon Dune X7">Inquire Now</button></a>
+
+            <img src="dune.jpg"
+              alt="2024 Lagoon Dune X7"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
+          <div class="car-body">
+
+            <span class="car-year">2024 MODEL</span>
+
+            <h3 class="car-title">Lagoon Dune X7</h3>
+
+            <p class="car-specs">
+              AWD <span>•</span> 11,500 km <span>•</span> Hybrid V8
+            </p>
+
+            <div class="car-details">
+              <span>Transmission</span>
+              <strong>Automatic</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Mileage</span>
+              <strong>11,500 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$72,400</p>
+              </div>
+
+              <span class="price-label">LUXURY SUV</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2024 Lagoon Dune X7">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
 
-        <article class="car-card" data-category="electric">
-          <img src="volt.jpg" alt="2025 Lagoon Volt S" class="car-img" />
+
+        <!-- CAR 3 -->
+        <article class="car-card luxury-card" data-category="electric"
+          data-price="64000" data-name="2025 Lagoon Volt S">
+
+          <div class="car-image-wrap">
+
+            <span class="car-tag">ELECTRIC</span>
+
+            <img src="volt.jpg"
+              alt="2025 Lagoon Volt S"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
           <div class="car-body">
-            <span class="car-tag">Electric</span>
-            <h3 class="car-title">2025 Lagoon Volt S</h3>
-            <p class="car-specs">Dual Motor • 1,100 km • 520 km Range</p>
-            <p class="car-price">$64,000</p>
-           <a href="#service-form"> <button class="btn btn-block inquire-btn" data-car="2025 Lagoon Volt S">Inquire Now</button></a>
+
+            <span class="car-year">2025 MODEL</span>
+
+            <h3 class="car-title">Lagoon Volt S</h3>
+
+            <p class="car-specs">
+              Dual Motor <span>•</span> 1,100 km <span>•</span> 520 km Range
+            </p>
+
+            <div class="car-details">
+              <span>Powertrain</span>
+              <strong>Dual Motor</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Range</span>
+              <strong>520 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$64,000</p>
+              </div>
+
+              <span class="price-label">ELECTRIC</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2025 Lagoon Volt S">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
 
-        <article class="car-card" data-category="suv">
-          <img src="trailmaster.jpg" alt="2023 Lagoon Trailmaster" class="car-img" />
-          <div class="car-body">
+
+        <!-- CAR 4 -->
+        <article class="car-card luxury-card" data-category="suv"
+          data-price="46500" data-name="2023 Lagoon Trailmaster">
+
+          <div class="car-image-wrap">
+
             <span class="car-tag">SUV</span>
-            <h3 class="car-title">2023 Lagoon Trailmaster</h3>
-            <p class="car-specs">4x4 • 24,000 km • 3.5L V6</p>
-            <p class="car-price">$46,500</p>
-            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2023 Lagoon Trailmaster">Inquire Now</button></a>
+
+            <img src="trailmaster.jpg"
+              alt="2023 Lagoon Trailmaster"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
+          <div class="car-body">
+
+            <span class="car-year">2023 MODEL</span>
+
+            <h3 class="car-title">Lagoon Trailmaster</h3>
+
+            <p class="car-specs">
+              4x4 <span>•</span> 24,000 km <span>•</span> 3.5L V6
+            </p>
+
+            <div class="car-details">
+              <span>Transmission</span>
+              <strong>Automatic</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Mileage</span>
+              <strong>24,000 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$46,500</p>
+              </div>
+
+              <span class="price-label">ALL TERRAIN</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2023 Lagoon Trailmaster">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
 
-        <article class="car-card" data-category="sedan">
-          <img src="speed-8.jpg" alt="2024 Lagoon Speed-8" class="car-img" />
+
+        <!-- CAR 5 -->
+        <article class="car-card luxury-card" data-category="sedan"
+          data-price="52500" data-name="2024 Lagoon Speed-8">
+
+          <div class="car-image-wrap">
+
+            <span class="car-tag">SEDAN</span>
+
+            <img src="speed-8.jpg"
+              alt="2024 Lagoon Speed-8"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
           <div class="car-body">
-            <span class="car-tag">Sedan</span>
-            <h3 class="car-title">2024 Lagoon Speed-8</h3>
-            <p class="car-specs">4x4 • 37,000 km • 5.0L V6</p>
-            <p class="car-price">$52,500</p>
-            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2024 Lagoon Speed-8">Inquire Now</button></a>
+
+            <span class="car-year">2024 MODEL</span>
+
+            <h3 class="car-title">Lagoon Speed-8</h3>
+
+            <p class="car-specs">
+              4x4 <span>•</span> 37,000 km <span>•</span> 5.0L V6
+            </p>
+
+            <div class="car-details">
+              <span>Drive</span>
+              <strong>4x4</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Mileage</span>
+              <strong>37,000 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$52,500</p>
+              </div>
+
+              <span class="price-label">PERFORMANCE</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2024 Lagoon Speed-8">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
 
-        <article class="car-card" data-category="electric">
-          <img src="speed-10.jpg" alt="2025 Lagoon Speed-10" class="car-img" />
+
+        <!-- CAR 6 -->
+        <article class="car-card luxury-card" data-category="electric"
+          data-price="72500" data-name="2025 Lagoon Speed-10">
+
+          <div class="car-image-wrap">
+
+            <span class="car-tag">ELECTRIC</span>
+
+            <img src="speed-10.jpg"
+              alt="2025 Lagoon Speed-10"
+              class="car-img"
+              loading="lazy">
+
+            <span class="image-overlay"></span>
+          </div>
+
           <div class="car-body">
-            <span class="car-tag">Electric</span>
-            <h3 class="car-title">2025 Lagoon Speed-10</h3>
-            <p class="car-specs">4x6 • 45,000 km • 4.5L V6</p>
-            <p class="car-price">$72,500</p>
-            <a href="#service-form"><button class="btn btn-block inquire-btn" data-car="2025 Lagoon Speed-10">Inquire Now</button></a>
+
+            <span class="car-year">2025 MODEL</span>
+
+            <h3 class="car-title">Lagoon Speed-10</h3>
+
+            <p class="car-specs">
+              4x6 <span>•</span> 45,000 km <span>•</span> 4.5L V6
+            </p>
+
+            <div class="car-details">
+              <span>Drive</span>
+              <strong>4x6</strong>
+            </div>
+
+            <div class="car-details">
+              <span>Mileage</span>
+              <strong>45,000 km</strong>
+            </div>
+
+            <div class="car-price-row">
+              <div>
+                <small>STARTING PRICE</small>
+                <p class="car-price">$72,500</p>
+              </div>
+
+              <span class="price-label">PERFORMANCE</span>
+            </div>
+
+            <button class="btn btn-block inquire-btn"
+              data-car="2025 Lagoon Speed-10">
+              INQUIRE NOW <span>→</span>
+            </button>
+
           </div>
         </article>
+
+      </div>
+
+      <p class="no-results" id="no-results" hidden>
+        No vehicles match your search. Try another name or category.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- WHY CHOOSE US -->
+  <section class="showroom-benefits">
+    <div class="container">
+
+      <div class="benefits-heading">
+        <span class="cars-eyebrow">THE LAGOON STANDARD</span>
+        <h2>MORE THAN JUST A CAR.</h2>
+        <p>Every detail matters. Every journey deserves excellence.</p>
+      </div>
+
+      <div class="benefits-grid">
+
+        <div class="benefit-card">
+          <span class="benefit-icon">✦</span>
+          <h3>150-POINT INSPECTION</h3>
+          <p>Our vehicles undergo detailed mechanical and cosmetic inspections.</p>
+        </div>
+
+        <div class="benefit-card">
+          <span class="benefit-icon">◇</span>
+          <h3>PREMIUM SELECTION</h3>
+          <p>Explore a carefully selected collection of luxury and performance vehicles.</p>
+        </div>
+
+        <div class="benefit-card">
+          <span class="benefit-icon">↗</span>
+          <h3>PERSONAL ASSISTANCE</h3>
+          <p>Our team is ready to help you find a vehicle that suits your needs.</p>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <div class="form-box">
-        <h2 class="section-title" style="margin-bottom: 1.5rem;">Buy A Car</h2>
-        <form id="service-form">
+
+  <!-- PURCHASE FORM -->
+  <section class="purchase-section" id="service-form">
+
+    <div class="container purchase-layout">
+
+      <div class="purchase-intro">
+
+        <span class="cars-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+
+        <h2>READY TO DRIVE<br><span>SOMETHING EXTRAORDINARY?</span></h2>
+
+        <p>
+          Interested in one of our vehicles?
+          Complete the inquiry form and let our team
+          assist you with the next steps.
+        </p>
+
+        <div class="purchase-note">
+          <span>✦</span>
+          Premium vehicles. Exceptional experiences.
+        </div>
+
+      </div>
+
+
+      <div class="form-box luxury-form-box">
+
+        <h2>BOOK A VEHICLE</h2>
+        <p class="form-subtitle">Submit your vehicle inquiry below.</p>
+
+        <form id="service-form-element">
+
           <div class="form-group">
             <label for="fullName">Full Name</label>
-            <input type="text" id="fullName" required placeholder="Alex Morgan" style="justify-content: center;text-align: center;align-items: center;"/>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required>
           </div>
+
           <div class="form-group">
             <label for="email">Email Address</label>
-            <input type="email" id="email" required placeholder="alex@example.com" style="justify-content: center;text-align: center;align-items: center;"/>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              required>
           </div>
-          <div class="form-group" >
-            <label for="serviceType">Preferred Car To Be Bought</label>
-            <select id="serviceType" required style="justify-content: center;text-align: center;align-items: center;">
+
+          <div class="form-group">
+            <label for="serviceType">Preferred Vehicle</label>
+
+            <select id="serviceType" name="car" required>
+              <option value="">Select a vehicle</option>
               <option value="2025 Lagoon Apex GT">2025 Lagoon Apex GT</option>
               <option value="2024 Lagoon Dune X7">2024 Lagoon Dune X7</option>
               <option value="2025 Lagoon Volt S">2025 Lagoon Volt S</option>
@@ -129,25 +598,49 @@
               <option value="2025 Lagoon Speed-10">2025 Lagoon Speed-10</option>
             </select>
           </div>
-          <div class="form-group" >
-            <label for="date">Preferred Date</label>
-            <input type="date" id="date" required style="justify-content: center;text-align: center;align-items: center;"/>
+
+          <div class="form-group">
+            <label for="date">Preferred Appointment Date</label>
+            <input
+              type="date"
+              id="date"
+              name="date"
+              required>
           </div>
-          <button type="submit" class="btn btn-block">Confirm Booking</button>
-          <p class="status-msg" id="service-status"></p>
+
+          <button type="submit" class="btn btn-block">
+            SUBMIT INQUIRY →
+          </button>
+
+          <p class="status-msg" id="service-status" role="status" aria-live="polite"></p>
+
+          <p class="form-disclaimer">
+            Submitting this form does not constitute a confirmed booking.
+          </p>
+
         </form>
+
       </div>
+
     </div>
   </section>
 
 
+  <!-- FOOTER -->
   <footer class="footer">
+
     <div class="container">
+
       <div class="footer-grid">
+
         <div>
           <h3>LAGOON MOTORS</h3>
-          <p>Delivering vetted performance automobiles and transparent ownership experiences.</p>
+          <p>
+            Delivering vetted performance automobiles
+            and transparent ownership experiences.
+          </p>
         </div>
+
         <div>
           <h4>Quick Links</h4>
           <ul>
@@ -157,28 +650,35 @@
             <li><a href="about.html">About Us</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Support</h4>
           <ul>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="t&c.html">Terms and Conditions</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Other Automobile Websites</h4>
           <ul>
-            <li><a href="https://nordmotion.com">Nord Automobiles</a></li>
-            <li><a href="https://gacmotor.com.ng">GAC Motors</a></li>
-            <li><a href="https://jacnigeria.com">JAC Nigeria</a></li>
+            <li><a href="https://nordmotion.com" target="_blank" rel="noopener noreferrer">Nord Automobiles</a></li>
+            <li><a href="https://gacmotor.com.ng" target="_blank" rel="noopener noreferrer">GAC Motors</a></li>
+            <li><a href="https://jacnigeria.com" target="_blank" rel="noopener noreferrer">JAC Nigeria</a></li>
           </ul>
         </div>
+
       </div>
+
       <div class="footer-bottom">
         <p>&copy; <span id="year"></span> Lagoon Motors. All rights reserved.</p>
       </div>
+
     </div>
   </footer>
 
   <script src="cars.js"></script>
+
 </body>
 </html>

@@ -4,18 +4,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore Lagoon Motors vehicle maintenance, diagnostics and repair services. Request a service appointment." />
   <title>Service Center | Lagoon Motors</title>
+
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="service.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
+  <!-- NAVIGATION -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo bounce">LAGOON <span>MOTORS</span></a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <a href="index.html" class="logo">LAGOON <span>MOTORS</span></a>
+
+      <button class="hamburger" id="hamburger"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links">
         <span></span>
         <span></span>
         <span></span>
       </button>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="cars.html">Cars For Sale</a></li>
@@ -28,81 +43,397 @@
     </div>
   </nav>
 
-  <header class="page-header">
-    <div class="container">
-      <h1>Certified Service & Maintenance</h1>
-      <p>Factory-trained technicians, genuine OEM parts, and transparent upfront estimates.</p>
-    </div>
-  </header>
+  <main>
 
-  <section class="section">
-    <div class="container">
-      <div class="cards-grid" style="margin-bottom: 4rem;">
-        <div class="car-card">
-          <div class="car-body">
-            <h3 class="car-title">Routine Maintenance</h3>
-            <h4 class="service-price">$125</h4>
-            <p class="car-specs">Synthetic oil changes, multi-point fluid inspections, filter replacements, and tire rotations.</p>
-          </div>
-        </div>
-        <div class="car-card">
-          <div class="car-body">
-            <h3 class="car-title">Diagnostics & Electrical</h3>
-            <h4 class="service-price">$725</h4>
-            <p class="car-specs">Advanced computer telemetry, battery health testing, and sensor calibration.</p>
-          </div>
-        </div>
-        <div class="car-card">
-          <div class="car-body">
-            <h3 class="car-title">Brakes & Suspension</h3>
-            <h4 class="service-price">$75</h4>
-            <p class="car-specs">Rotor resurfacing, performance pad upgrades, wheel alignment, and shock replacement.</p>
-          </div>
+    <!-- HERO -->
+    <header class="service-hero">
+      <div class="service-hero-overlay"></div>
+
+      <div class="container service-hero-content">
+        <span class="service-eyebrow">LAGOON MOTORS SERVICE CENTER</span>
+
+        <h1>Precision Care.<br><span>Exceptional Performance.</span></h1>
+
+        <p>
+          From routine maintenance to advanced diagnostics, give your vehicle
+          the attention and care it deserves.
+        </p>
+
+        <div class="service-hero-buttons">
+          <a href="#booking" class="service-btn">
+            BOOK A SERVICE <span>↗</span>
+          </a>
+
+          <a href="#services" class="service-outline-btn">
+            EXPLORE SERVICES
+          </a>
         </div>
       </div>
 
-      <div class="form-box">
-        <h2 class="section-title" style="margin-bottom: 1.5rem;">Schedule an Appointment</h2>
-        <form id="service-form">
-          <div class="form-group">
-            <label for="fullName">Full Name</label>
-            <input type="text" id="fullName" required placeholder="Alex Morgan" style="justify-content: center;text-align: center;align-items: center;"/>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" required placeholder="alex@example.com" style="justify-content: center;text-align: center;align-items: center;"/>
-          </div>
-          <div class="form-group">
-            <label for="vehicle">Vehicle Make, Model & Year</label>
-            <input type="text" id="vehicle" required placeholder="e.g., 2024 Lagoon Dune X7" style="justify-content: center;text-align: center;align-items: center;"/>
-          </div>
-          <div class="form-group" >
-            <label for="serviceType">Service Needed</label>
-            <select id="serviceType" required style="justify-content: center;text-align: center;align-items: center;">
-              <option value="Routine Oil & Filter">Routine Oil & Filter</option>
-              <option value="Engine Diagnostics">Engine Diagnostics</option>
-              <option value="Brake & Tire Service">Brake & Tire Service</option>
-              <option value="Full Inspection">Full 150-Point Inspection</option>
-            </select>
-          </div>
-          <div class="form-group" >
-            <label for="date">Preferred Date</label>
-            <input type="date" id="date" required style="justify-content: center;text-align: center;align-items: center;"/>
-          </div>
-          <button type="submit" class="btn btn-block">Confirm Booking</button>
-          <p class="status-msg" id="service-status"></p>
-        </form>
+      <div class="service-hero-caption">
+        ENGINEERED FOR PERFORMANCE. MAINTAINED FOR EXCELLENCE.
       </div>
-    </div>
-  </section>
+    </header>
 
+    <!-- INTRODUCTION -->
+    <section class="service-intro section">
+      <div class="container service-intro-grid">
+
+        <div class="service-intro-content">
+          <span class="service-eyebrow">CARE THAT GOES FURTHER</span>
+
+          <h2>Keep Every Journey<br><span>Running Smoothly.</span></h2>
+
+          <p>
+            Your vehicle deserves more than occasional attention.
+            At Lagoon Motors, our service approach focuses on careful
+            inspections, clear communication and maintenance solutions
+            designed around your vehicle.
+          </p>
+
+          <p>
+            Whether you need routine maintenance, electrical diagnostics
+            or brake and suspension checks, we're here to help you plan
+            your next service.
+          </p>
+
+          <a href="#booking" class="service-text-link">
+            REQUEST AN APPOINTMENT <span>→</span>
+          </a>
+        </div>
+
+        <div class="service-intro-image">
+          <img src="trailmaster.jpg" alt="Vehicle ready for professional maintenance">
+          <div class="service-image-label">
+            <span>THE LAGOON STANDARD</span>
+            <strong>Care in Every Detail.</strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section service-options" id="services">
+      <div class="container">
+
+        <div class="service-section-heading">
+          <span class="service-eyebrow">WHAT WE OFFER</span>
+          <h2>Our <span>Services.</span></h2>
+          <p>
+            Explore our maintenance options and choose the service
+            that best matches your vehicle's needs.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <span class="service-icon">01</span>
+              <span class="service-tag">ESSENTIAL CARE</span>
+            </div>
+
+            <h3>Routine Maintenance</h3>
+
+            <p>
+              Keep your vehicle in good working condition with scheduled
+              maintenance and essential checks.
+            </p>
+
+            <ul>
+              <li>Oil and filter replacement</li>
+              <li>Fluid level inspection</li>
+              <li>Filter checks</li>
+              <li>Tire rotation and inspection</li>
+            </ul>
+
+            <div class="service-card-bottom">
+              <div>
+                <span class="price-label">Starting from</span>
+                <strong>$125</strong>
+              </div>
+              <button class="service-select-btn" data-service="Routine Maintenance">
+                SELECT <span>→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card featured-service">
+            <div class="featured-label">ADVANCED CARE</div>
+
+            <div class="service-card-top">
+              <span class="service-icon">02</span>
+              <span class="service-tag">TECHNOLOGY</span>
+            </div>
+
+            <h3>Diagnostics & Electrical</h3>
+
+            <p>
+              Investigate warning indicators and electrical concerns
+              with appropriate diagnostic checks.
+            </p>
+
+            <ul>
+              <li>Computer diagnostic scans</li>
+              <li>Battery health checks</li>
+              <li>Sensor inspection</li>
+              <li>Electrical system assessment</li>
+            </ul>
+
+            <div class="service-card-bottom">
+              <div>
+                <span class="price-label">Starting from</span>
+                <strong>$725</strong>
+              </div>
+              <button class="service-select-btn" data-service="Diagnostics & Electrical">
+                SELECT <span>→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <span class="service-icon">03</span>
+              <span class="service-tag">ROAD SAFETY</span>
+            </div>
+
+            <h3>Brakes & Suspension</h3>
+
+            <p>
+              Have key braking and suspension components inspected
+              to help maintain vehicle control and comfort.
+            </p>
+
+            <ul>
+              <li>Brake system inspection</li>
+              <li>Brake pad assessment</li>
+              <li>Wheel alignment checks</li>
+              <li>Suspension inspection</li>
+            </ul>
+
+            <div class="service-card-bottom">
+              <div>
+                <span class="price-label">Starting from</span>
+                <strong>$75</strong>
+              </div>
+              <button class="service-select-btn" data-service="Brakes & Suspension">
+                SELECT <span>→</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="service-disclaimer">
+          Prices shown are indicative starting prices from the original
+          service list. Final costs depend on vehicle condition, parts
+          and work required. Request an estimate before authorising repairs.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="service-process">
+      <div class="container">
+
+        <div class="service-section-heading">
+          <span class="service-eyebrow">A CLEARER SERVICE EXPERIENCE</span>
+          <h2>How It <span>Works.</span></h2>
+          <p>Four simple steps to get your service request started.</p>
+        </div>
+
+        <div class="process-grid">
+
+          <div class="process-item">
+            <span class="process-number">01</span>
+            <h3>Choose a Service</h3>
+            <p>Select the maintenance or inspection you need.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">02</span>
+            <h3>Send Your Request</h3>
+            <p>Enter your contact details and preferred appointment date.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">03</span>
+            <h3>Confirm Details</h3>
+            <p>Arrange confirmation and discuss the service requirements.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">04</span>
+            <h3>Vehicle Assessment</h3>
+            <p>Have your vehicle assessed and review the proposed work.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="section service-booking-section" id="booking">
+      <div class="container booking-grid">
+
+        <div class="booking-info">
+          <span class="service-eyebrow">LET'S GET YOU BOOKED</span>
+
+          <h2>Schedule Your<br><span>Service Appointment.</span></h2>
+
+          <p>
+            Tell us a little about your vehicle and the service you need.
+            We'll use your request details to help arrange the next step.
+          </p>
+
+          <div class="booking-feature">
+            <span class="booking-feature-icon">✓</span>
+            <div>
+              <h3>Clear Service Requests</h3>
+              <p>Tell us what your vehicle needs before an appointment is arranged.</p>
+            </div>
+          </div>
+
+          <div class="booking-feature">
+            <span class="booking-feature-icon">✓</span>
+            <div>
+              <h3>Vehicle-Specific Details</h3>
+              <p>Include the make, model and year of your vehicle.</p>
+            </div>
+          </div>
+
+          <div class="booking-feature">
+            <span class="booking-feature-icon">✓</span>
+            <div>
+              <h3>Appointment Follow-Up</h3>
+              <p>Keep your preferred date ready for confirmation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-form-box">
+          <div class="form-heading">
+            <span>APPOINTMENT REQUEST</span>
+            <h3>Tell Us About Your Vehicle</h3>
+            <p>Fields marked with * are required.</p>
+          </div>
+
+          <form id="service-form">
+
+            <div class="service-form-grid">
+
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="vehicle">Vehicle Make, Model & Year *</label>
+                <input
+                  type="text"
+                  id="vehicle"
+                  name="vehicle"
+                  placeholder="e.g. 2024 Lagoon Dune X7"
+                  required
+                />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="serviceType">Service Needed *</label>
+                <select id="serviceType" name="serviceType" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Routine Maintenance">Routine Maintenance</option>
+                  <option value="Diagnostics & Electrical">Diagnostics & Electrical</option>
+                  <option value="Brakes & Suspension">Brakes & Suspension</option>
+                  <option value="Full Inspection">Full 150-Point Inspection</option>
+                  <option value="Other">Other / Not Sure</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="date">Preferred Appointment Date *</label>
+                <input
+                  type="date"
+                  id="date"
+                  name="date"
+                  required
+                />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="message">Additional Information</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Describe any concerns or additional details (optional)..."
+                ></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="service-submit-btn">
+              SEND SERVICE REQUEST <span>↗</span>
+            </button>
+
+            <p class="service-status" id="service-status" role="status" aria-live="polite"></p>
+
+            <p class="form-note">
+              This form prepares a request on this page. It does not send
+              your information to Lagoon Motors until a submission service
+              or backend is connected.
+            </p>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="service-cta">
+      <div class="container">
+        <span class="service-eyebrow">LAGOON MOTORS</span>
+        <h2>Give Your Vehicle<br><span>The Attention It Deserves.</span></h2>
+        <a href="#booking" class="service-btn">
+          REQUEST AN APPOINTMENT <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
+
       <div class="footer-grid">
         <div>
           <h3>LAGOON MOTORS</h3>
           <p>Delivering vetted performance automobiles and transparent ownership experiences.</p>
         </div>
+
         <div>
           <h4>Quick Links</h4>
           <ul>
@@ -112,28 +443,33 @@
             <li><a href="about.html">About Us</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Support</h4>
           <ul>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="t&c.html">Terms and Conditions</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Other Automobile Websites</h4>
           <ul>
-            <li><a href="https://nordmotion.com">Nord Automobiles</a></li>
-            <li><a href="https://gacmotor.com.ng">GAC Motors</a></li>
-            <li><a href="https://jacnigeria.com">JAC Nigeria</a></li>
+            <li><a href="https://nordmotion.com" target="_blank" rel="noopener noreferrer">Nord Automobiles</a></li>
+            <li><a href="https://gacmotor.com.ng" target="_blank" rel="noopener noreferrer">GAC Motors</a></li>
+            <li><a href="https://jacnigeria.com" target="_blank" rel="noopener noreferrer">JAC Nigeria</a></li>
           </ul>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; <span id="year"></span> Lagoon Motors. All rights reserved.</p>
       </div>
+
     </div>
   </footer>
 
-  <script src="service.js"></script> 
+  <script src="service.js"></script>
 </body>
 </html>

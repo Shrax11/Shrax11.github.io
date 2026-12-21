@@ -4,18 +4,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover the story, standards and values behind Lagoon Motors." />
   <title>About Us | Lagoon Motors</title>
+
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
+
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo bounce">LAGOON <span>MOTORS</span></a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <a href="index.html" class="logo">LAGOON <span>MOTORS</span></a>
+
+      <button class="hamburger" id="hamburger"
+        aria-label="Toggle navigation" aria-expanded="false"
+        aria-controls="nav-links">
         <span></span>
         <span></span>
         <span></span>
       </button>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="cars.html">Cars For Sale</a></li>
@@ -28,38 +39,198 @@
     </div>
   </nav>
 
-  <header class="page-header">
-    <div class="container">
-      <h1>About Lagoon Motors</h1>
-      <p>Built on engineering integrity, honest pricing, and a passion for modern automotive excellence.</p>
-    </div>
-  </header>
+  <main>
+    <!-- HERO -->
+    <header class="about-hero">
+      <div class="about-hero-overlay"></div>
+      <div class="container about-hero-content">
+        <span class="about-eyebrow">THE LAGOON MOTORS STORY</span>
+        <h1>More Than Cars.<br><span>A Standard of Excellence.</span></h1>
+        <p>
+          Built on engineering integrity, honest pricing and a passion
+          for modern automotive excellence.
+        </p>
+        <a href="#our-story" class="about-btn">DISCOVER OUR STORY <span>↗</span></a>
+      </div>
+      <div class="hero-caption">DRIVE WITH CONFIDENCE. DRIVE WITH PURPOSE.</div>
+    </header>
 
-  <section class="section">
-    <div class="container text-content">
-      <h2>Our Story</h2>
-      <p>Founded in 1987 with a bid to keep up with the growing economy and a mission to remove friction and hidden markups from car buying, Lagoon Motors curates high-reliability luxury, utility, and electric vehicles for discerning drivers.</p>
-
-      <h2>The Lagoon Standard</h2>
-      <p>Every vehicle in our showroom passes a rigorous 150-point mechanical, structural, and digital diagnostic audit. We provide full service histories and transparent out-the-door pricing on every car we sell.</p>
-
-      <div class="cards-grid" style="margin-top: 2.5rem;">
-        <div class="car-card">
-          <div class="car-body">
-            <h3 class="car-title">150-Point Audit</h3>
-            <p class="car-specs">Strict mechanical and cosmetic certification before listing.</p>
+    <!-- INTRODUCTION -->
+    <section class="about-intro section" id="our-story">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="apex.jpg" alt="Luxury performance vehicle from Lagoon Motors">
+          <div class="image-label">
+            <span>EST.</span>
+            <strong>1987</strong>
           </div>
         </div>
-        <div class="car-card">
-          <div class="car-body">
-            <h3 class="car-title">Transparent Pricing</h3>
-            <p class="car-specs">Zero hidden dealership fees or surprise add-ons.</p>
+
+        <div class="intro-content">
+          <span class="about-eyebrow">WHO WE ARE</span>
+          <h2>Driven by Passion.<br><span>Defined by Trust.</span></h2>
+          <p>
+            Founded in 1987, Lagoon Motors was built around a simple idea:
+            make finding the right vehicle a more transparent and confident
+            experience.
+          </p>
+          <p>
+            Our showroom brings together luxury, utility, performance and
+            electric vehicles for drivers who value quality, reliability
+            and thoughtful engineering.
+          </p>
+          <p>
+            We believe choosing a car should feel exciting, not complicated.
+            That is why we focus on clear information, carefully reviewed
+            vehicles and a customer experience built around trust.
+          </p>
+          <a href="cars.html" class="text-link">EXPLORE OUR VEHICLES <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="about-stats">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>1987</strong>
+          <span>Our founding year</span>
+        </div>
+        <div class="stat-item">
+          <strong>150</strong>
+          <span>Inspection checkpoints</span>
+        </div>
+        <div class="stat-item">
+          <strong>3</strong>
+          <span>Vehicle categories</span>
+        </div>
+        <div class="stat-item">
+          <strong>1</strong>
+          <span>Commitment to transparency</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STANDARD -->
+    <section class="section lagoon-standard">
+      <div class="container">
+        <div class="section-heading">
+          <span class="about-eyebrow">THE LAGOON STANDARD</span>
+          <h2>Quality Is Never <span>An Option.</span></h2>
+          <p>
+            Every detail matters. Our approach is built around the standards
+            that make vehicle ownership more reassuring.
+          </p>
+        </div>
+
+        <div class="standard-grid">
+          <article class="standard-card">
+            <div class="standard-icon">01</div>
+            <h3>150-Point Audit</h3>
+            <p>
+              Vehicles undergo mechanical, structural and digital diagnostic
+              checks before being listed.
+            </p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="standard-card">
+            <div class="standard-icon">02</div>
+            <h3>Transparent Pricing</h3>
+            <p>
+              We aim to make vehicle pricing clear, with no hidden dealership
+              fees or unexpected add-ons.
+            </p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="standard-card">
+            <div class="standard-icon">03</div>
+            <h3>Vehicle Information</h3>
+            <p>
+              We provide available service history and vehicle details to
+              help customers make informed decisions.
+            </p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="standard-card">
+            <div class="standard-icon">04</div>
+            <h3>Customer Focus</h3>
+            <p>
+              We put clear communication and helpful support at the centre
+              of the buying experience.
+            </p>
+            <span class="card-line"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values-section">
+      <div class="container values-grid">
+        <div class="values-content">
+          <span class="about-eyebrow">WHAT GUIDES US</span>
+          <h2>Our Values.<br><span>Our Promise.</span></h2>
+          <p>
+            A great vehicle is only part of a great ownership experience.
+            The way we work matters just as much.
+          </p>
+
+          <div class="value-row">
+            <span class="value-number">01</span>
+            <div>
+              <h3>Integrity</h3>
+              <p>Honest information and straightforward communication.</p>
+            </div>
+          </div>
+
+          <div class="value-row">
+            <span class="value-number">02</span>
+            <div>
+              <h3>Quality</h3>
+              <p>Careful attention to vehicle condition and presentation.</p>
+            </div>
+          </div>
+
+          <div class="value-row">
+            <span class="value-number">03</span>
+            <div>
+              <h3>Innovation</h3>
+              <p>An appreciation for modern engineering and new technology.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="values-image">
+          <img src="dune.jpg" alt="Lagoon Motors vehicle displayed in a showroom">
+          <div class="values-image-caption">
+            <span>THE ROAD AHEAD</span>
+            <strong>Built for every journey.</strong>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- CALL TO ACTION -->
+    <section class="about-cta">
+      <div class="container cta-content">
+        <span class="about-eyebrow">YOUR NEXT JOURNEY STARTS HERE</span>
+        <h2>Find the Vehicle<br><span>That Moves You.</span></h2>
+        <p>
+          Explore our collection and discover a more considered way to
+          choose your next vehicle.
+        </p>
+        <div class="cta-buttons">
+          <a href="cars.html" class="about-btn">VIEW AVAILABLE CARS <span>↗</span></a>
+          <a href="service.html" class="about-outline-btn">VISIT OUR SERVICE CENTER</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -67,6 +238,7 @@
           <h3>LAGOON MOTORS</h3>
           <p>Delivering vetted performance automobiles and transparent ownership experiences.</p>
         </div>
+
         <div>
           <h4>Quick Links</h4>
           <ul>
@@ -76,22 +248,26 @@
             <li><a href="about.html">About Us</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Support</h4>
           <ul>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="t&c.html">Terms and Conditions</a></li>
           </ul>
         </div>
+
         <div>
           <h4>Other Automobile Websites</h4>
           <ul>
-            <li><a href="https://nordmotion.com">Nord Automobiles</a></li>
-            <li><a href="https://gacmotor.com.ng">GAC Motors</a></li>
-            <li><a href="https://jacnigeria.com">JAC Nigeria</a></li>
+            <li><a href="https://nordmotion.com" target="_blank" rel="noopener noreferrer">Nord Automobiles</a></li>
+            <li><a href="https://gacmotor.com.ng" target="_blank" rel="noopener noreferrer">GAC Motors</a></li>
+            <li><a href="https://jacnigeria.com" target="_blank" rel="noopener noreferrer">JAC Nigeria</a></li>
           </ul>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; <span id="year"></span> Lagoon Motors. All rights reserved.</p>
       </div>

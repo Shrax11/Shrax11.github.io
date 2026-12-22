@@ -1,0 +1,57 @@
+body {
+    padding-left: 10px;
+    background-color: hsl(47, 88%, 63%);
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    border: 1px solid hsl(0, 0%, 7%);
+    border-radius: 20px;
+    width: 30vw;
+    height: 80vh;
+    text-align: left;
+    box-shadow: 6px 6px hsl(0, 0%, 7%);
+    background-color: hsl(0, 0%, 100%);
+    margin-top: 10vh;
+}
+
+.card img {
+    width: 30vw;
+    height: 40vh;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.Learning-btn {
+    background: hsl(47, 88%, 63%);
+    width: 100px;
+    margin: 10px 0;
+    text-align: center;
+    border-radius: 10px;
+    height: 40px;
+    border: none
+    display: block;
+    color: hsl(0, 0%, 7%);
+}
+
+.main-title {
+    font-weight: 800;
+    display: block;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.light-gray {
+    color: hsl(0, 0%, 42%);
+}
+
+.profile-pic {
+    height: 30px;
+}
+
+.profile-pic img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}

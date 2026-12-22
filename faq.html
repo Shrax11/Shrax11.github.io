@@ -1,460 +1,634 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
 
   <title>Frequently Asked Questions | Lagoon Motors</title>
 
+  <!-- MAIN CSS -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- FAQ CSS -->
+  <link rel="stylesheet" href="faq.css">
+
+  <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- MATERIAL ICONS -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 </head>
 
-<body class="faq-page">
+<body>
 
-  <!-- NAVIGATION -->
+  <!-- ================= NAVIGATION ================= -->
+
   <nav class="navbar">
+
     <div class="container nav-container">
 
       <a href="index.html" class="logo bounce">
         LAGOON <span>MOTORS</span>
       </a>
 
-      <button class="hamburger" id="hamburger"
+      <button
+        class="hamburger"
+        id="hamburger"
         aria-label="Toggle Menu"
         aria-expanded="false"
         aria-controls="nav-links">
+
         <span></span>
         <span></span>
         <span></span>
+
       </button>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="cars.html">Cars For Sale</a></li>
-        <li><a href="service.html">Service</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="faq.html" class="active">FAQ</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="t&c.html">Terms and Conditions</a></li>
+
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="cars.html">Cars For Sale</a>
+        </li>
+
+        <li>
+          <a href="service.html">Service</a>
+        </li>
+
+        <li>
+          <a href="about.html">About</a>
+        </li>
+
+        <li>
+          <a href="faq.html" class="active">FAQ</a>
+        </li>
+
+        <li>
+          <a href="privacy.html">Privacy Policy</a>
+        </li>
+
+        <li>
+          <a href="t&c.html">Terms and Conditions</a>
+        </li>
+
       </ul>
 
     </div>
+
   </nav>
 
 
-  <!-- FAQ HERO -->
+  <!-- ================= FAQ HERO ================= -->
+
   <header class="faq-hero">
+
     <div class="faq-hero-overlay"></div>
 
     <div class="container faq-hero-content">
-      <span class="faq-eyebrow">LAGOON MOTORS SUPPORT</span>
+
+      <span class="faq-label">
+        LAGOON MOTORS SUPPORT
+      </span>
 
       <h1>
-        Frequently Asked
-        <span>Questions.</span>
+        Frequently Asked <span>Questions</span>
       </h1>
 
       <p>
-        Everything you need to know about purchasing,
-        financing, maintaining and owning your next vehicle.
+        Clear answers regarding vehicle purchases, financing,
+        warranties, trade-ins, and automobile servicing.
       </p>
 
       <a href="#faq-section" class="faq-hero-btn">
-        EXPLORE ANSWERS
-        <span>↗</span>
+        Explore Questions
+        <span class="material-icons">arrow_downward</span>
       </a>
+
     </div>
 
-    <div class="faq-hero-glow"></div>
   </header>
 
 
-  <!-- FAQ SECTION -->
-  <main>
+  <!-- ================= FAQ SECTION ================= -->
 
-    <section class="section faq-section" id="faq-section">
+  <section class="section faq-section" id="faq-section">
 
-      <div class="container">
+    <div class="container">
 
-        <div class="faq-heading">
-          <span class="faq-eyebrow">WE'RE HERE TO HELP</span>
+      <div class="faq-heading">
 
-          <h2>How Can We <span>Help You?</span></h2>
+        <span class="faq-label">
+          HOW CAN WE HELP?
+        </span>
 
-          <p>
-            Browse our frequently asked questions or search
-            for a specific topic below.
-          </p>
-        </div>
-
-
-        <!-- SEARCH -->
-        <div class="faq-tools">
-
-          <div class="faq-search">
-            <span class="search-icon" aria-hidden="true">⌕</span>
-
-            <input
-              type="search"
-              id="faq-search"
-              placeholder="Search your question..."
-              aria-label="Search frequently asked questions">
-          </div>
-
-          <button type="button" id="faq-toggle-all" class="faq-toggle-all">
-            Expand All +
-          </button>
-
-        </div>
-
-
-        <!-- FAQ ITEMS -->
-        <div class="faq-container" id="faq-list">
-
-          <!-- QUESTION 1 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-1">
-
-              <span class="faq-number">01</span>
-
-              <span class="faq-question-text">
-                Do your vehicles come with a warranty?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-1" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  Yes. Every pre-owned vehicle sold by Lagoon Motors
-                  includes a 12-month / 15,000-km powertrain warranty,
-                  with optional extended bumper-to-bumper coverage
-                  available.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 2 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-2">
-
-              <span class="faq-number">02</span>
-
-              <span class="faq-question-text">
-                Can I trade in my current vehicle?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-2" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  Absolutely. Bring your vehicle in for a complimentary
-                  30-minute appraisal, and we will apply its market
-                  value directly toward your next purchase.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 3 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-3">
-
-              <span class="faq-number">03</span>
-
-              <span class="faq-question-text">
-                Do you offer in-house financing options?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-3" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  We partner with leading banks and credit institutions
-                  to provide flexible loan terms ranging from 24 to
-                  72 months with competitive interest rates.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 4 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-4">
-
-              <span class="faq-number">04</span>
-
-              <span class="faq-question-text">
-                Can I service a car purchased elsewhere?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-4" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  Yes. Our service bay welcomes all makes and models
-                  for routine maintenance, diagnostics and mechanical
-                  repairs.
-                  Visit our
-                  <a href="service.html">service page</a>
-                  for more information.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 5 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-5">
-
-              <span class="faq-number">05</span>
-
-              <span class="faq-question-text">
-                Can I inspect a vehicle before purchasing it?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-5" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  We encourage customers to learn about and inspect
-                  a vehicle before making a purchase. Contact our
-                  team to discuss arranging a viewing.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 6 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-6">
-
-              <span class="faq-number">06</span>
-
-              <span class="faq-question-text">
-                How can I find out more about a vehicle?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-6" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  Browse our Cars For Sale page to explore the
-                  available vehicles. You can contact our team
-                  for further information about a particular car.
-                </p>
-                <a href="cars.html">Explore available vehicles →</a>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 7 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-7">
-
-              <span class="faq-number">07</span>
-
-              <span class="faq-question-text">
-                What types of vehicle servicing do you provide?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-7" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  Our listed services include routine maintenance,
-                  vehicle diagnostics and mechanical repairs.
-                  Contact our service team to discuss your vehicle's
-                  requirements.
-                </p>
-                <a href="service.html">View our services →</a>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- QUESTION 8 -->
-          <div class="faq-item">
-
-            <button class="faq-question"
-              aria-expanded="false"
-              aria-controls="faq-answer-8">
-
-              <span class="faq-number">08</span>
-
-              <span class="faq-question-text">
-                Where can I read your privacy policy?
-              </span>
-
-              <span class="faq-icon" aria-hidden="true">+</span>
-
-            </button>
-
-            <div class="faq-answer" id="faq-answer-8" hidden>
-              <div class="faq-answer-inner">
-                <p>
-                  You can read about how our website handles
-                  information by visiting our Privacy Policy page.
-                </p>
-                <a href="privacy.html">Read our Privacy Policy →</a>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-
-        <!-- NO RESULTS -->
-        <div class="faq-no-results" id="faq-no-results" hidden>
-          <span>?</span>
-          <h3>No questions found</h3>
-          <p>Try searching with a different keyword.</p>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- CONTACT CTA -->
-    <section class="faq-cta">
-      <div class="container faq-cta-content">
-
-        <span class="faq-eyebrow">NEED MORE INFORMATION?</span>
-
-        <h2>Still Have <span>Questions?</span></h2>
+        <h2>
+          Everything You Need <span>To Know</span>
+        </h2>
 
         <p>
-          Our team is ready to help you make your next
-          automobile experience a great one.
+          Browse our frequently asked questions to learn more
+          about Lagoon Motors and our automobile services.
         </p>
 
-        <a href="about.html" class="faq-cta-btn">
-          GET IN TOUCH <span>↗</span>
+      </div>
+
+
+      <div class="faq-container">
+
+
+        <!-- FAQ 01 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">01</span>
+
+            <span class="faq-question-text">
+              Do your vehicles come with a warranty?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Warranty availability and coverage depend on the
+              particular vehicle. Please confirm the applicable
+              warranty details, duration, and conditions with
+              Lagoon Motors before completing your purchase.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 02 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">02</span>
+
+            <span class="faq-question-text">
+              Can I trade in my current vehicle?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Trade-in enquiries can be discussed with our team.
+              The value of your current vehicle will depend on
+              factors such as its condition, model, mileage,
+              and current market value.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 03 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">03</span>
+
+            <span class="faq-question-text">
+              Do you offer vehicle financing options?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Financing availability depends on the vehicle and
+              the arrangements currently offered. Contact our
+              team to discuss available payment or financing
+              options before making a purchase decision.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 04 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">04</span>
+
+            <span class="faq-question-text">
+              Can I service a car at Lagoon Motors if I bought it elsewhere?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Please contact our service team to confirm whether
+              your vehicle's make, model, and required maintenance
+              are supported.
+              Visit our
+              <a href="service.html">Service Page</a>
+              for more information.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 05 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">05</span>
+
+            <span class="faq-question-text">
+              Can I book a test drive before purchasing a vehicle?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              You can enquire about arranging a test drive for
+              a vehicle you are interested in. Availability and
+              requirements should be confirmed with our team.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 06 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">06</span>
+
+            <span class="faq-question-text">
+              How can I find out if a vehicle is available?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Visit our Cars For Sale page to explore the
+              vehicles displayed on our website. Contact
+              Lagoon Motors to confirm the current availability
+              of a particular vehicle.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 07 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">07</span>
+
+            <span class="faq-question-text">
+              Can I request additional pictures of a vehicle?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Yes. You can enquire about additional photographs
+              and details of a vehicle by contacting our team.
+              Please specify the vehicle you are interested in.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 08 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">08</span>
+
+            <span class="faq-question-text">
+              What payment methods are available?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Available payment methods should be confirmed
+              directly with Lagoon Motors before completing
+              a transaction. Always verify payment instructions
+              through an official communication channel.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 09 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">09</span>
+
+            <span class="faq-question-text">
+              Do you offer vehicle delivery?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Delivery arrangements may depend on the vehicle
+              and destination. Please enquire directly to
+              confirm whether delivery can be arranged and
+              whether additional charges apply.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <!-- FAQ 10 -->
+
+        <details class="faq-item">
+
+          <summary class="faq-question">
+
+            <span class="faq-number">10</span>
+
+            <span class="faq-question-text">
+              How can I learn more about Lagoon Motors?
+            </span>
+
+            <span class="faq-icon material-icons">
+              add
+            </span>
+
+          </summary>
+
+          <div class="faq-answer">
+
+            <p>
+              Visit our
+              <a href="about.html">About Us page</a>
+              to learn more about Lagoon Motors, our objectives,
+              and our commitment to automobile ownership.
+            </p>
+
+          </div>
+
+        </details>
+
+
+      </div>
+
+
+      <!-- FAQ BOTTOM SECTION -->
+
+      <div class="faq-bottom">
+
+        <span class="material-icons">
+          directions_car
+        </span>
+
+        <h3>
+          Ready to Find Your <span>Next Car?</span>
+        </h3>
+
+        <p>
+          Explore our automobile collection and discover
+          your next driving experience.
+        </p>
+
+        <a href="cars.html" class="faq-bottom-btn">
+          Explore Cars
+          <span class="material-icons">arrow_forward</span>
         </a>
 
       </div>
-    </section>
 
-  </main>
+    </div>
+
+  </section>
 
 
-  <!-- FOOTER -->
+  <!-- ================= FOOTER ================= -->
+
   <footer class="footer">
+
     <div class="container">
 
       <div class="footer-grid">
 
+
+        <!-- BRAND -->
+
         <div>
+
           <h3>LAGOON MOTORS</h3>
+
           <p>
-            Delivering vetted performance automobiles and
-            transparent ownership experiences.
+            Delivering quality automobiles and creating
+            transparent vehicle ownership experiences.
           </p>
+
         </div>
 
+
+        <!-- QUICK LINKS -->
+
         <div>
+
           <h4>Quick Links</h4>
+
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="cars.html">Cars For Sale</a></li>
-            <li><a href="service.html">Service Center</a></li>
-            <li><a href="about.html">About Us</a></li>
+
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+
+            <li>
+              <a href="cars.html">Cars For Sale</a>
+            </li>
+
+            <li>
+              <a href="service.html">Service Center</a>
+            </li>
+
+            <li>
+              <a href="about.html">About Us</a>
+            </li>
+
           </ul>
+
         </div>
 
+
+        <!-- SUPPORT -->
+
         <div>
+
           <h4>Support</h4>
+
           <ul>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="t&c.html">Terms and Conditions</a></li>
+
+            <li>
+              <a href="faq.html">FAQ</a>
+            </li>
+
+            <li>
+              <a href="privacy.html">Privacy Policy</a>
+            </li>
+
+            <li>
+              <a href="t&c.html">Terms and Conditions</a>
+            </li>
+
           </ul>
+
         </div>
 
+
+        <!-- OTHER AUTOMOBILE WEBSITES -->
+
         <div>
+
           <h4>Other Automobile Websites</h4>
+
           <ul>
-            <li><a href="https://nordmotion.com">Nord Automobiles</a></li>
-            <li><a href="https://gacmotor.com.ng">GAC Motors</a></li>
-            <li><a href="https://jacnigeria.com">JAC Nigeria</a></li>
+
+            <li>
+              <a href="https://nordmotion.com" target="_blank" rel="noopener noreferrer">
+                Nord Automobiles
+              </a>
+            </li>
+
+            <li>
+              <a href="https://gacmotor.com.ng" target="_blank" rel="noopener noreferrer">
+                GAC Motors
+              </a>
+            </li>
+
+            <li>
+              <a href="https://jacnigeria.com" target="_blank" rel="noopener noreferrer">
+                JAC Nigeria
+              </a>
+            </li>
+
           </ul>
+
         </div>
+
 
       </div>
 
+
+      <!-- COPYRIGHT -->
+
       <div class="footer-bottom">
+
         <p>
           &copy; <span id="year"></span>
           Lagoon Motors. All rights reserved.
         </p>
+
       </div>
 
     </div>
+
   </footer>
 
 
-  <script src="faq.js"></script>
+  <!-- JAVASCRIPT -->
+
+  <script src="faq.js" defer></script>
 
 </body>
+
 </html>
+```
